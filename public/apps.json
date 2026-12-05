@@ -6,6 +6,28 @@
   },
 
   {
+    "name": "AP Village Apps",
+    "url": "https://ap.vidhwaan.com",
+    "icon": "https://ap.vidhwaan.com/icons/logo.png"
+  },
+  {
+    "name": "Kerala Village Apps",
+    "url": "https://kerala.vidhwaan.com",
+    "icon": "https://kerala.vidhwaan.com/icons/logo.png"
+  },
+
+  {
+    "name": "Tamil Nadu Village Apps",
+    "url": "https://tamilnadu.vidhwaan.com",
+    "icon": "https://tamilnadu.vidhwaan.com/icons/logo.png"
+  },
+  {
+    "name": "Karnataka Village Apps",
+    "url": "https://karnataka.vidhwaan.com",
+    "icon": "https://karnataka.vidhwaan.com/icons/logo.png"
+  },
+  
+  {
     "name": "Adurupalli",
     "url": "https://adurupalli.vidhwaan.com",
     "icon": "https://adurupalli.vidhwaan.com/icons/logo.png"
